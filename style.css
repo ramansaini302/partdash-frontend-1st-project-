@@ -104,7 +104,7 @@ div h4 {
   background: whitesmoke;
   text-align: center;
   gap: 10px;
-  margin: 0px auto;
+  margin: 8px auto;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 .product-card {
@@ -160,11 +160,95 @@ div h4 {
 .product-card button:hover {
   background: #FFC107;
 }
+/*...*/
+h5 {
+  font-size: 30px;
+}
+#products2 {
+  display: inline;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 0px auto;
+  background-color: white;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-content: center;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  margin-left: 25px;
+  margin-right: 25px;
+}
+.product-card2 {
+  width: 20% ;
+  padding: 15px;
+  background: whitesmoke;
+  text-align: center;
+  gap: 30px;
+  margin: 8px auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.product-card2 {
+    background-color: Whitesmoke;
+    height:250px;
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+}
+.product-card2 img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+}
+
+.product-card2 h5 {
+  font-size: 17px;
+  margin: 10px 0 5px;
+  background-color:whitesmoke;
+}
+.product-card2 del {
+  font-size: 15px;
+  color: red;
+  margin: 5px 0;
+  background-color: whitesmoke;
+}
+
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0;
+  background-color: whitesmoke;
+}
+.product-card2 p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+  background-color: whitesmoke;
+}
+
+.product-card2 button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background:  #FFC107;
+  color:black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.product-card2 button:hover {
+  background: #FFC107;
+}
+
 #cart-section {
   text-align: center;
   margin: 40px auto;
-  max-width: 600px ;
-  
+  max-width: 600px ; 
 }
 .cart-item {
   display: flex;
