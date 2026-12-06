@@ -8,11 +8,12 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
+     
     <header class="heading-box">
     <p style="display: flex; justify-content: space-between; width: 100%;"><span><img src="logo.jpeg" alt="partdash logo" style="width: 300px; height: 150px;"></span><span><button id="view-cart=btn" onclick="openCart()">🛒 </button></span>
     <p style="display: flex; justify-content: space-between; width: 100%;"><span>FREE delivery above ₹999 </span><span>PartDash@Offical</span></p></header>
-    <br>
-    <h1><img src="img.png" alt="PartDash" style="width: 100%; height: max-content;"></h1>
+    
+<section class="main-background">
 
     <!--==========================================-->
     <!--================= OFFERS ================= -->
@@ -65,8 +66,9 @@
 <!--============================================-->
     
     <br><br>
-    <h2><strong>Shop by Category</strong></h2>
-    <div><h4>
+    
+    <h2><strong>SHOP BY CATEGORY</strong></h2>
+    <div class="category"><h4>
         <button type="button" onclick="showCategory('side mirrors')"><i class="fa-solid fa-car-side"></i><br>Side Mirror</button>
         <button type="button" onclick="showCategory('break pads')"><i class="fa-solid fa-circle-dot brake-icon"></i><br>Break Pad</button>
         <button type="button" onclick="showCategory('oils & fluids')"><i class="fa-solid fa-gas-pump"></i><br>Oils & Fluids</button>
@@ -76,6 +78,7 @@
         <button type="button" onclick="showCategory('wipers')"><i class="fa-solid fa-wind"></i><br>Wipers</button>
         <button type="button" onclick="showCategory('filters')"><i class="fa-solid fa-filter"></i><br>Filters</button></h4>
     </div>
+
 
     <!--===================================================-->
     <!--================= PRODUCT CARDS =================-->
@@ -722,7 +725,8 @@
     <div class="price">₹499 Only</div>
     <button onclick="addtocart('Side Mirror Mounting Base - Swift/Dzire',499)">Add to Cart</button>
 </div></section>
-        
+</section>
+      
 <!--============================================-->
 <!--================= PRODUCTS ================ -->
 <!--============================================-->
@@ -917,6 +921,7 @@
     </button>
 </section>
 <h5>PartDash@2026</h5>
+
 <script src="script.js"></script> 
 </body>
 </html>
